@@ -154,7 +154,7 @@ Project/
 ├── tech_search_engine/
 │   ├── __init__.py
 │   ├── crawler.py              # Focused technical web crawler
-│   ├── index_builder.py        # Text preprocessing and inverted-index builder
+│   ├── preprocessor_indexer.py        # Text preprocessing and inverted-index builder
 │   ├── ranker.py               # BM25 and TF-IDF retrieval
 │   └── evaluate_rankers.py     # Offline ranking evaluation and reports
 │
