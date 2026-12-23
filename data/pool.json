@@ -1,0 +1,806 @@
+{
+  "python api security postman": {
+    "doc_0158": {
+      "title": "How to Learn Python for JavaScript Developers [Full Handbook]",
+      "url": "https://www.freecodecamp.org/news/learn-python-for-javascript-developers-handbook/",
+      "snippet": "",
+      "ranks": {
+        "tf": 1
+      }
+    },
+    "doc_0163": {
+      "title": "Java vs Python: Basic Python for Java Developers",
+      "url": "https://realpython.com/java-vs-python/",
+      "snippet": "",
+      "ranks": {
+        "tf": 2
+      }
+    },
+    "doc_0186": {
+      "title": "Python Command-Line Arguments",
+      "url": "https://realpython.com/python-command-line-arguments/",
+      "snippet": "",
+      "ranks": {
+        "tf": 3
+      }
+    },
+    "doc_0032": {
+      "title": "A Close Look at a FastAPI Example Application",
+      "url": "https://realpython.com/fastapi-python-web-apis/",
+      "snippet": "",
+      "ranks": {
+        "tf": 4,
+        "tfidf": 6,
+        "bm25": 6
+      }
+    },
+    "doc_0128": {
+      "title": "How to Build CRUD Operations with .NET Core – A Todo API Handbook",
+      "url": "https://www.freecodecamp.org/news/build-crud-operations-with-dotnet-core-handbook/",
+      "snippet": "",
+      "ranks": {
+        "tf": 5,
+        "tfidf": 2,
+        "bm25": 1
+      }
+    },
+    "doc_0162": {
+      "title": "Invalid Syntax in Python: What It Means and How to Fix It",
+      "url": "https://realpython.com/invalid-syntax-python/",
+      "snippet": "",
+      "ranks": {
+        "tf": 6
+      }
+    },
+    "doc_0187": {
+      "title": "Simplify Complex Numbers With Python",
+      "url": "https://realpython.com/python-complex-numbers/",
+      "snippet": "",
+      "ranks": {
+        "tf": 7
+      }
+    },
+    "doc_0146": {
+      "title": "The AI Chatbot Handbook – How to Build an AI Chatbot with Redis, Python, and GPT",
+      "url": "https://www.freecodecamp.org/news/how-to-build-an-ai-chatbot-with-redis-python-and-gpt/",
+      "snippet": "",
+      "ranks": {
+        "tf": 8,
+        "tfidf": 3,
+        "bm25": 2
+      }
+    },
+    "doc_0173": {
+      "title": "Using pandas and Python to Explore Your Dataset",
+      "url": "https://realpython.com/pandas-python-explore-dataset/",
+      "snippet": "",
+      "ranks": {
+        "tf": 9
+      }
+    },
+    "doc_0159": {
+      "title": "How to Learn to Code and Get a Developer Job [Full Book]",
+      "url": "https://www.freecodecamp.org/news/learn-to-code-book/",
+      "snippet": "",
+      "ranks": {
+        "tf": 10
+      }
+    },
+    "doc_0136": {
+      "title": "How to Deploy Genkit Apps on Cloudflare Workers",
+      "url": "https://www.freecodecamp.org/news/deploy-genkit-apps-on-cloudflare-workers/",
+      "snippet": "",
+      "ranks": {
+        "tfidf": 1,
+        "bm25": 3
+      }
+    },
+    "doc_0140": {
+      "title": "How Rate Limiting Works: Token Bucket, Leaky Bucket, and Sliding Window Explained",
+      "url": "https://www.freecodecamp.org/news/how-rate-limiting-works-token-bucket-leaky-bucket-and-sliding-window-explained/",
+      "snippet": "",
+      "ranks": {
+        "tfidf": 4,
+        "bm25": 4
+      }
+    },
+    "doc_0010": {
+      "title": "OpenAI's New Top AI Model Can Watch Video and Hear Sound",
+      "url": "https://realpython.com/ai-news-weekly-2026-12-18/",
+      "snippet": "",
+      "ranks": {
+        "tfidf": 5,
+        "bm25": 5
+      }
+    },
+    "doc_0145": {
+      "title": "How to Build an AI Agent with Encryption and Cryptographic Authorization",
+      "url": "https://www.freecodecamp.org/news/how-to-build-an-ai-agent-with-encryption-and-cryptographic-authorization/",
+      "snippet": "",
+      "ranks": {
+        "tfidf": 7,
+        "bm25": 7
+      }
+    },
+    "doc_0050": {
+      "title": "Seven Checks Passed. My Solana Safety Agent Still Said “Wait.”",
+      "url": "https://dev.to/cheekypaulie/seven-checks-passed-my-solana-safety-agent-still-said-wait-29ic/",
+      "snippet": "",
+      "ranks": {
+        "tfidf": 8
+      }
+    },
+    "doc_0090": {
+      "title": "Debugging an Open-Weight x402 AI Agent with Sentry Agent Tracing: 6.1x Faster & 84.5% Fewer Tokens",
+      "url": "https://dev.to/larynab/debugging-an-open-weight-x402-ai-agent-with-sentry-agent-tracing-61x-faster-845-fewer-tokens-11c9/",
+      "snippet": "",
+      "ranks": {
+        "tfidf": 9
+      }
+    },
+    "doc_0056": {
+      "title": "How I Built a Zero-Telemetry Windows App Locker & AES-256 Vault",
+      "url": "https://dev.to/dipak_meshram_26/how-i-built-a-zero-telemetry-windows-app-locker-aes-256-vault-1k8h/",
+      "snippet": "",
+      "ranks": {
+        "tfidf": 10
+      }
+    },
+    "doc_0123": {
+      "title": "How to Become a Full-Stack Developer in 2025 (and Get a Job) – A Handbook for Beginners",
+      "url": "https://www.freecodecamp.org/news/become-a-full-stack-developer-and-get-a-job/",
+      "snippet": "",
+      "ranks": {
+        "bm25": 8
+      }
+    },
+    "doc_0152": {
+      "title": "How to Write Clean Code – Tips and Best Practices (Full Handbook)",
+      "url": "https://www.freecodecamp.org/news/how-to-write-clean-code/",
+      "snippet": "",
+      "ranks": {
+        "bm25": 9
+      }
+    },
+    "doc_0144": {
+      "title": "How to Build an Agentic Home Network Security System with A2A, A2UI, Flutter, Serverpod 4 and Antigravity",
+      "url": "https://www.freecodecamp.org/news/how-to-build-an-agentic-home-network-security-system/",
+      "snippet": "",
+      "ranks": {
+        "bm25": 10
+      }
+    }
+  },
+  "python programming for beginners": {
+    "doc_0158": {
+      "title": "How to Learn Python for JavaScript Developers [Full Handbook]",
+      "url": "https://www.freecodecamp.org/news/learn-python-for-javascript-developers-handbook/",
+      "snippet": "",
+      "ranks": {
+        "tf": 1,
+        "bm25": 1
+      }
+    },
+    "doc_0159": {
+      "title": "How to Learn to Code and Get a Developer Job [Full Book]",
+      "url": "https://www.freecodecamp.org/news/learn-to-code-book/",
+      "snippet": "",
+      "ranks": {
+        "tf": 2,
+        "bm25": 2
+      }
+    },
+    "doc_0186": {
+      "title": "Python Command-Line Arguments",
+      "url": "https://realpython.com/python-command-line-arguments/",
+      "snippet": "",
+      "ranks": {
+        "tf": 3
+      }
+    },
+    "doc_0163": {
+      "title": "Java vs Python: Basic Python for Java Developers",
+      "url": "https://realpython.com/java-vs-python/",
+      "snippet": "",
+      "ranks": {
+        "tf": 4
+      }
+    },
+    "doc_0014": {
+      "title": "The Beginner's Guide to Python Turtle",
+      "url": "https://realpython.com/beginners-guide-python-turtle/",
+      "snippet": "",
+      "ranks": {
+        "tf": 5,
+        "tfidf": 4,
+        "bm25": 3
+      }
+    },
+    "doc_0162": {
+      "title": "Invalid Syntax in Python: What It Means and How to Fix It",
+      "url": "https://realpython.com/invalid-syntax-python/",
+      "snippet": "",
+      "ranks": {
+        "tf": 6
+      }
+    },
+    "doc_0157": {
+      "title": "Learn Linux for Beginners: From Basics to Advanced Techniques [Full Book]",
+      "url": "https://www.freecodecamp.org/news/learn-linux-for-beginners-book-basic-to-advanced/",
+      "snippet": "",
+      "ranks": {
+        "tf": 7
+      }
+    },
+    "doc_0187": {
+      "title": "Simplify Complex Numbers With Python",
+      "url": "https://realpython.com/python-complex-numbers/",
+      "snippet": "",
+      "ranks": {
+        "tf": 8
+      }
+    },
+    "doc_0180": {
+      "title": "Using the \"and\" Boolean Operator in Python",
+      "url": "https://realpython.com/python-and-operator/",
+      "snippet": "",
+      "ranks": {
+        "tf": 9
+      }
+    },
+    "doc_0173": {
+      "title": "Using pandas and Python to Explore Your Dataset",
+      "url": "https://realpython.com/pandas-python-explore-dataset/",
+      "snippet": "",
+      "ranks": {
+        "tf": 10
+      }
+    },
+    "doc_0153": {
+      "title": "Introducing Contributor Cohorts",
+      "url": "https://www.freecodecamp.org/news/introducing-contributor-cohorts/",
+      "snippet": "",
+      "ranks": {
+        "tfidf": 1,
+        "bm25": 5
+      }
+    },
+    "doc_0037": {
+      "title": "How Long Does It Take to Learn Python?",
+      "url": "https://realpython.com/how-long-does-it-take-to-learn-python/",
+      "snippet": "",
+      "ranks": {
+        "tfidf": 2,
+        "bm25": 4
+      }
+    },
+    "doc_0001": {
+      "title": "How to Add Python to PATH",
+      "url": "https://realpython.com/add-python-to-path/",
+      "snippet": "",
+      "ranks": {
+        "tfidf": 3,
+        "bm25": 7
+      }
+    },
+    "doc_0021": {
+      "title": "How to Convert a Python String to int",
+      "url": "https://realpython.com/convert-python-string-to-int/",
+      "snippet": "",
+      "ranks": {
+        "tfidf": 5
+      }
+    },
+    "doc_0121": {
+      "title": "AI Agents for Beginners – From Architecture to a Working Sales & Lead Enrichment Agent",
+      "url": "https://www.freecodecamp.org/news/ai-agents-for-beginners-from-architecture-to-a-working-sales-lead-enrichment-agent/",
+      "snippet": "",
+      "ranks": {
+        "tfidf": 6
+      }
+    },
+    "doc_0031": {
+      "title": "Embedded Python: Build a Game on the BBC micro:bit",
+      "url": "https://realpython.com/embedded-python/",
+      "snippet": "",
+      "ranks": {
+        "tfidf": 7
+      }
+    },
+    "doc_0033": {
+      "title": "A Python Guide to the Fibonacci Sequence",
+      "url": "https://realpython.com/fibonacci-sequence-python/",
+      "snippet": "",
+      "ranks": {
+        "tfidf": 8
+      }
+    },
+    "doc_0181": {
+      "title": "Python's .append(): Add Items to Your Lists in Place",
+      "url": "https://realpython.com/python-append/",
+      "snippet": "",
+      "ranks": {
+        "tfidf": 9,
+        "bm25": 10
+      }
+    },
+    "doc_0129": {
+      "title": "Build iOS & Android Apps with Claude Code, Expo, and Parallel AI Agents",
+      "url": "https://www.freecodecamp.org/news/build-ios-android-apps-with-claude-code-expo-and-parallel-ai-agents/",
+      "snippet": "",
+      "ranks": {
+        "tfidf": 10
+      }
+    },
+    "doc_0155": {
+      "title": "The Golang Handbook – A Beginner's Guide to Learning Go",
+      "url": "https://www.freecodecamp.org/news/learn-golang-handbook/",
+      "snippet": "",
+      "ranks": {
+        "bm25": 6
+      }
+    },
+    "doc_0156": {
+      "title": "Learn JavaScript for Beginners – JS Basics Handbook",
+      "url": "https://www.freecodecamp.org/news/learn-javascript-for-beginners/",
+      "snippet": "",
+      "ranks": {
+        "bm25": 8
+      }
+    },
+    "doc_0132": {
+      "title": "Learn Clustering in Python – A Machine Learning Engineering Handbook",
+      "url": "https://www.freecodecamp.org/news/clustering-in-python-a-machine-learning-handbook/",
+      "snippet": "",
+      "ranks": {
+        "bm25": 9
+      }
+    }
+  },
+  "REST API CRUD development": {
+    "doc_0159": {
+      "title": "How to Learn to Code and Get a Developer Job [Full Book]",
+      "url": "https://www.freecodecamp.org/news/learn-to-code-book/",
+      "snippet": "",
+      "ranks": {
+        "tf": 1
+      }
+    },
+    "doc_0128": {
+      "title": "How to Build CRUD Operations with .NET Core – A Todo API Handbook",
+      "url": "https://www.freecodecamp.org/news/build-crud-operations-with-dotnet-core-handbook/",
+      "snippet": "",
+      "ranks": {
+        "tf": 2,
+        "tfidf": 3,
+        "bm25": 3
+      }
+    },
+    "doc_0123": {
+      "title": "How to Become a Full-Stack Developer in 2025 (and Get a Job) – A Handbook for Beginners",
+      "url": "https://www.freecodecamp.org/news/become-a-full-stack-developer-and-get-a-job/",
+      "snippet": "",
+      "ranks": {
+        "tf": 3,
+        "tfidf": 5,
+        "bm25": 4
+      }
+    },
+    "doc_0032": {
+      "title": "A Close Look at a FastAPI Example Application",
+      "url": "https://realpython.com/fastapi-python-web-apis/",
+      "snippet": "",
+      "ranks": {
+        "tf": 4,
+        "tfidf": 1,
+        "bm25": 1
+      }
+    },
+    "doc_0127": {
+      "title": "The REST API Handbook – How to Build, Test, Consume, and Document REST APIs",
+      "url": "https://www.freecodecamp.org/news/build-consume-and-document-a-rest-api/",
+      "snippet": "",
+      "ranks": {
+        "tf": 5,
+        "tfidf": 4,
+        "bm25": 5
+      }
+    },
+    "doc_0138": {
+      "title": "Front End JavaScript Development Handbook – React, Angular, and Vue Compared",
+      "url": "https://www.freecodecamp.org/news/front-end-javascript-development-react-angular-vue-compared/",
+      "snippet": "",
+      "ranks": {
+        "tf": 6
+      }
+    },
+    "doc_0146": {
+      "title": "The AI Chatbot Handbook – How to Build an AI Chatbot with Redis, Python, and GPT",
+      "url": "https://www.freecodecamp.org/news/how-to-build-an-ai-chatbot-with-redis-python-and-gpt/",
+      "snippet": "",
+      "ranks": {
+        "tf": 7
+      }
+    },
+    "doc_0131": {
+      "title": "The GraphQL API Handbook – How to Build, Test, Consume and Document GraphQL APIs",
+      "url": "https://www.freecodecamp.org/news/building-consuming-and-documenting-a-graphql-api/",
+      "snippet": "",
+      "ranks": {
+        "tf": 8,
+        "tfidf": 7,
+        "bm25": 7
+      }
+    },
+    "doc_0151": {
+      "title": "How to Use Classes in JavaScript – A Handbook for Beginners",
+      "url": "https://www.freecodecamp.org/news/how-to-use-classes-in-javascript-handbook/",
+      "snippet": "",
+      "ranks": {
+        "tf": 9
+      }
+    },
+    "doc_0158": {
+      "title": "How to Learn Python for JavaScript Developers [Full Handbook]",
+      "url": "https://www.freecodecamp.org/news/learn-python-for-javascript-developers-handbook/",
+      "snippet": "",
+      "ranks": {
+        "tf": 10
+      }
+    },
+    "doc_0122": {
+      "title": "The Software Architecture Handbook",
+      "url": "https://www.freecodecamp.org/news/an-introduction-to-software-architecture-patterns/",
+      "snippet": "",
+      "ranks": {
+        "tfidf": 2,
+        "bm25": 2
+      }
+    },
+    "doc_0034": {
+      "title": "Use a Flask Blueprint to Architect Your Applications",
+      "url": "https://realpython.com/flask-blueprint/",
+      "snippet": "",
+      "ranks": {
+        "tfidf": 6,
+        "bm25": 6
+      }
+    },
+    "doc_0050": {
+      "title": "Seven Checks Passed. My Solana Safety Agent Still Said “Wait.”",
+      "url": "https://dev.to/cheekypaulie/seven-checks-passed-my-solana-safety-agent-still-said-wait-29ic/",
+      "snippet": "",
+      "ranks": {
+        "tfidf": 8
+      }
+    },
+    "doc_0024": {
+      "title": "Build a Personal Diary With Django and Python",
+      "url": "https://realpython.com/django-diary-project-python/",
+      "snippet": "",
+      "ranks": {
+        "tfidf": 9,
+        "bm25": 8
+      }
+    },
+    "doc_0010": {
+      "title": "OpenAI's New Top AI Model Can Watch Video and Hear Sound",
+      "url": "https://realpython.com/ai-news-weekly-2026-12-18/",
+      "snippet": "",
+      "ranks": {
+        "tfidf": 10,
+        "bm25": 10
+      }
+    },
+    "doc_0016": {
+      "title": "Build a Content Aggregator in Python",
+      "url": "https://realpython.com/build-a-content-aggregator-python/",
+      "snippet": "",
+      "ranks": {
+        "bm25": 9
+      }
+    }
+  },
+  "authentication authorization security": {
+    "doc_0145": {
+      "title": "How to Build an AI Agent with Encryption and Cryptographic Authorization",
+      "url": "https://www.freecodecamp.org/news/how-to-build-an-ai-agent-with-encryption-and-cryptographic-authorization/",
+      "snippet": "",
+      "ranks": {
+        "tf": 1,
+        "tfidf": 1,
+        "bm25": 1
+      }
+    },
+    "doc_0148": {
+      "title": "How to Build Scalable Access Control for Your Web App [Full Handbook]",
+      "url": "https://www.freecodecamp.org/news/how-to-build-scalable-access-control-for-your-web-app/",
+      "snippet": "",
+      "ranks": {
+        "tf": 2,
+        "tfidf": 4,
+        "bm25": 3
+      }
+    },
+    "doc_0123": {
+      "title": "How to Become a Full-Stack Developer in 2025 (and Get a Job) – A Handbook for Beginners",
+      "url": "https://www.freecodecamp.org/news/become-a-full-stack-developer-and-get-a-job/",
+      "snippet": "",
+      "ranks": {
+        "tf": 3,
+        "tfidf": 5,
+        "bm25": 2
+      }
+    },
+    "doc_0154": {
+      "title": "The CI/CD Handbook: Learn Continuous Integration and Delivery with GitHub Actions, Docker, and Google Cloud Run",
+      "url": "https://www.freecodecamp.org/news/learn-continuous-integration-delivery-and-deployment/",
+      "snippet": "",
+      "ranks": {
+        "tf": 4,
+        "tfidf": 7,
+        "bm25": 4
+      }
+    },
+    "doc_0157": {
+      "title": "Learn Linux for Beginners: From Basics to Advanced Techniques [Full Book]",
+      "url": "https://www.freecodecamp.org/news/learn-linux-for-beginners-book-basic-to-advanced/",
+      "snippet": "",
+      "ranks": {
+        "tf": 5
+      }
+    },
+    "doc_0161": {
+      "title": "Python and MongoDB: Connecting to NoSQL Databases",
+      "url": "https://realpython.com/introduction-to-mongodb-and-python/",
+      "snippet": "",
+      "ranks": {
+        "tf": 6
+      }
+    },
+    "doc_0144": {
+      "title": "How to Build an Agentic Home Network Security System with A2A, A2UI, Flutter, Serverpod 4 and Antigravity",
+      "url": "https://www.freecodecamp.org/news/how-to-build-an-agentic-home-network-security-system/",
+      "snippet": "",
+      "ranks": {
+        "tf": 7
+      }
+    },
+    "doc_0156": {
+      "title": "Learn JavaScript for Beginners – JS Basics Handbook",
+      "url": "https://www.freecodecamp.org/news/learn-javascript-for-beginners/",
+      "snippet": "",
+      "ranks": {
+        "tf": 8
+      }
+    },
+    "doc_0088": {
+      "title": "What If Artificial Intelligence Is Waiting?",
+      "url": "https://dev.to/khalisollis/what-if-artificial-intelligence-is-waiting-1581/",
+      "snippet": "",
+      "ranks": {
+        "tf": 9,
+        "tfidf": 8
+      }
+    },
+    "doc_0024": {
+      "title": "Build a Personal Diary With Django and Python",
+      "url": "https://realpython.com/django-diary-project-python/",
+      "snippet": "",
+      "ranks": {
+        "tf": 10,
+        "tfidf": 10,
+        "bm25": 9
+      }
+    },
+    "doc_0056": {
+      "title": "How I Built a Zero-Telemetry Windows App Locker & AES-256 Vault",
+      "url": "https://dev.to/dipak_meshram_26/how-i-built-a-zero-telemetry-windows-app-locker-aes-256-vault-1k8h/",
+      "snippet": "",
+      "ranks": {
+        "tfidf": 2,
+        "bm25": 5
+      }
+    },
+    "doc_0061": {
+      "title": "PhishScope: an explained phishing verdict, and the honest cost of explaining it",
+      "url": "https://dev.to/dwivedula_samrudh_e8cad8d/phishscope-an-explained-phishing-verdict-and-the-honest-cost-of-explaining-it-23n7/",
+      "snippet": "",
+      "ranks": {
+        "tfidf": 3,
+        "bm25": 8
+      }
+    },
+    "doc_0071": {
+      "title": "Can a Policy Rewrite Keep Every Number and Still Change Who May Book?",
+      "url": "https://dev.to/gde/can-a-policy-rewrite-keep-every-number-and-still-change-who-may-book-3ji2/",
+      "snippet": "",
+      "ranks": {
+        "tfidf": 6
+      }
+    },
+    "doc_0012": {
+      "title": "How to Use Google's Antigravity CLI for AI Code Assistance",
+      "url": "https://realpython.com/antigravity-cli/",
+      "snippet": "",
+      "ranks": {
+        "tfidf": 9,
+        "bm25": 6
+      }
+    },
+    "doc_0027": {
+      "title": "Build a Social Network With Django – Part 1",
+      "url": "https://realpython.com/django-social-network-1/",
+      "snippet": "",
+      "ranks": {
+        "bm25": 7
+      }
+    },
+    "doc_0131": {
+      "title": "The GraphQL API Handbook – How to Build, Test, Consume and Document GraphQL APIs",
+      "url": "https://www.freecodecamp.org/news/building-consuming-and-documenting-a-graphql-api/",
+      "snippet": "",
+      "ranks": {
+        "bm25": 10
+      }
+    }
+  },
+  "AI chatbot Python Redis": {
+    "doc_0158": {
+      "title": "How to Learn Python for JavaScript Developers [Full Handbook]",
+      "url": "https://www.freecodecamp.org/news/learn-python-for-javascript-developers-handbook/",
+      "snippet": "",
+      "ranks": {
+        "tf": 1
+      }
+    },
+    "doc_0163": {
+      "title": "Java vs Python: Basic Python for Java Developers",
+      "url": "https://realpython.com/java-vs-python/",
+      "snippet": "",
+      "ranks": {
+        "tf": 2
+      }
+    },
+    "doc_0146": {
+      "title": "The AI Chatbot Handbook – How to Build an AI Chatbot with Redis, Python, and GPT",
+      "url": "https://www.freecodecamp.org/news/how-to-build-an-ai-chatbot-with-redis-python-and-gpt/",
+      "snippet": "",
+      "ranks": {
+        "tf": 3,
+        "tfidf": 1,
+        "bm25": 1
+      }
+    },
+    "doc_0186": {
+      "title": "Python Command-Line Arguments",
+      "url": "https://realpython.com/python-command-line-arguments/",
+      "snippet": "",
+      "ranks": {
+        "tf": 4
+      }
+    },
+    "doc_0017": {
+      "title": "Build an LLM RAG Chatbot With LangChain",
+      "url": "https://realpython.com/build-llm-rag-chatbot-with-langchain/",
+      "snippet": "",
+      "ranks": {
+        "tf": 5,
+        "tfidf": 7,
+        "bm25": 5
+      }
+    },
+    "doc_0015": {
+      "title": "ChatterBot: Build a Chatbot With Python",
+      "url": "https://realpython.com/build-a-chatbot-python-chatterbot/",
+      "snippet": "",
+      "ranks": {
+        "tf": 6,
+        "tfidf": 2,
+        "bm25": 2
+      }
+    },
+    "doc_0162": {
+      "title": "Invalid Syntax in Python: What It Means and How to Fix It",
+      "url": "https://realpython.com/invalid-syntax-python/",
+      "snippet": "",
+      "ranks": {
+        "tf": 7
+      }
+    },
+    "doc_0187": {
+      "title": "Simplify Complex Numbers With Python",
+      "url": "https://realpython.com/python-complex-numbers/",
+      "snippet": "",
+      "ranks": {
+        "tf": 8
+      }
+    },
+    "doc_0173": {
+      "title": "Using pandas and Python to Explore Your Dataset",
+      "url": "https://realpython.com/pandas-python-explore-dataset/",
+      "snippet": "",
+      "ranks": {
+        "tf": 9
+      }
+    },
+    "doc_0180": {
+      "title": "Using the \"and\" Boolean Operator in Python",
+      "url": "https://realpython.com/python-and-operator/",
+      "snippet": "",
+      "ranks": {
+        "tf": 10
+      }
+    },
+    "doc_0009": {
+      "title": "AI Coding Agents Guide: A Map of the Four Workflow Types",
+      "url": "https://realpython.com/ai-coding-agents-guide/",
+      "snippet": "",
+      "ranks": {
+        "tfidf": 3,
+        "bm25": 6
+      }
+    },
+    "doc_0022": {
+      "title": "Data Engineer Interview Questions With Python",
+      "url": "https://realpython.com/data-engineer-interview-questions-python/",
+      "snippet": "",
+      "ranks": {
+        "tfidf": 4,
+        "bm25": 9
+      }
+    },
+    "doc_0144": {
+      "title": "How to Build an Agentic Home Network Security System with A2A, A2UI, Flutter, Serverpod 4 and Antigravity",
+      "url": "https://www.freecodecamp.org/news/how-to-build-an-agentic-home-network-security-system/",
+      "snippet": "",
+      "ranks": {
+        "tfidf": 5,
+        "bm25": 3
+      }
+    },
+    "doc_0140": {
+      "title": "How Rate Limiting Works: Token Bucket, Leaky Bucket, and Sliding Window Explained",
+      "url": "https://www.freecodecamp.org/news/how-rate-limiting-works-token-bucket-leaky-bucket-and-sliding-window-explained/",
+      "snippet": "",
+      "ranks": {
+        "tfidf": 6,
+        "bm25": 7
+      }
+    },
+    "doc_0177": {
+      "title": "How to Defend a Python RAG App Against Prompt Injection",
+      "url": "https://realpython.com/prompt-injection-python/",
+      "snippet": "",
+      "ranks": {
+        "tfidf": 8,
+        "bm25": 8
+      }
+    },
+    "doc_0123": {
+      "title": "How to Become a Full-Stack Developer in 2025 (and Get a Job) – A Handbook for Beginners",
+      "url": "https://www.freecodecamp.org/news/become-a-full-stack-developer-and-get-a-job/",
+      "snippet": "",
+      "ranks": {
+        "tfidf": 9,
+        "bm25": 4
+      }
+    },
+    "doc_0121": {
+      "title": "AI Agents for Beginners – From Architecture to a Working Sales & Lead Enrichment Agent",
+      "url": "https://www.freecodecamp.org/news/ai-agents-for-beginners-from-architecture-to-a-working-sales-lead-enrichment-agent/",
+      "snippet": "",
+      "ranks": {
+        "tfidf": 10
+      }
+    },
+    "doc_0012": {
+      "title": "How to Use Google's Antigravity CLI for AI Code Assistance",
+      "url": "https://realpython.com/antigravity-cli/",
+      "snippet": "",
+      "ranks": {
+        "bm25": 10
+      }
+    }
+  }
+}

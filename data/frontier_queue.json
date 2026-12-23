@@ -1,0 +1,4202 @@
+[
+  {
+    "url": "https://realpython.com/python-linear-algebra/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-logging-source-code/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-math-module/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-maze-solver/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-metaclasses/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-microservices-grpc/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-modulo-operator/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-mysql/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-namedtuple/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-nltk-sentiment-analysis/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-not-operator/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-optional-arguments/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-ordereddict/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-parallel-processing/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-practice-problems/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-quiz-application/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-redis/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-reverse-list/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-sum-function/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-testing/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-toml/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-typer-cli/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-versions-docker/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-vs-cpp/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-xml-parser/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-youtube-channels/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-zipfile/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/qt-designer-python/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/queue-in-python/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/reverse-string-python/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/sdd-openspec/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/structural-pattern-matching/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/tic-tac-toe-python/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/visualizing-python-plt-scatter/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/what-can-i-do-with-python/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://dev.to/launchdarkly/building-a-data-extraction-pipeline-with-launchdarkly-3ee3/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/launchdarkly/migrate-a-hardcoded-langgraph-agent-to-launchdarkly-ai-configs-in-20-minutes-2oh7/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/libme/uv-vs-poetry-vs-pip-tools-which-gives-you-a-reproducible-python-docker-build-pml/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/lutimize/my-agent-examined-50-things-that-did-not-exist-and-not-one-tool-span-failed-18l3/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/luxdevhq/the-judgement-paradox-navigating-developer-apathy-in-an-ai-accelerated-world-2m0m/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/maciejziel/i-re-ran-8-real-n1-fixes-on-django-61-with-fetchpeers-it-made-4-of-them-unnecessary-2m9/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/malek_mahmoud_0cffa1f9558/snowglobe-rehearse-a-crisis-with-ai-agents-before-it-happens-1ii8/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/mandhan_63/cutting-multi-hop-graphrag-p95-latency-by-757-catching-silent-hallucinations-with-sentry-ai-jna/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/marclundgren/i-built-an-ai-grader-that-reads-photos-of-your-system-design-sketches-2j36/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/mateidslx/how-i-built-a-zero-chromium-dynamic-og-image-api-111-ms-9-deterministic-mcp-guardrails-for-ai-3o05/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/matinbodaghi/turning-a-github-contribution-graph-into-an-animated-pcb-with-zero-external-servers-363p/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/max_quimby/where-kv-cache-lives-while-the-agent-runs-a-tool-6b7/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/miguelbc7/consistent-hashing-en-produccion-como-escalar-caches-y-shards-sin-tumbar-tu-base-de-datos-3h11/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/muhammadahmadsandhu01/9-robotstxt-rules-that-behave-differently-than-you-think-rfc-9309-explained-3jk0/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/nabeelbaghoor/i-asked-my-own-saas-how-many-calls-last-week-it-has-three-answers-1ch9/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/nenhibi/building-a-multi-agent-system-with-langgraph-portfoliograph-2l2l/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/nniicccc/tracing-a-tiny-math-worksheet-qa-agent-with-sentry-the-query-that-returned-nothing-2hcm/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/olegkukharenko/what-35-published-ai-written-stories-taught-me-limit-words-not-characters-and-check-the-numbers-3e8g/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/papajams/we-stopped-asking-whether-the-code-looked-secure-we-made-it-prove-it-1i71/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/paullovelace/devin-is-now-on-iphone-and-ipad-start-sessions-answer-pings-and-merge-prs-from-your-phone-31bh/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/pratyush_ranjan_roul/cometflow-code-ide-built-for-developers-by-developers-lets-build-it-together-43on/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/qarbeq/polymarket-prices-vs-what-happened-brier-score-0137-at-1-day-before-close-3o4e/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/rayyer/snowed-in-my-openclaw-agent-read-the-inventory-so-openshell-cut-every-road-out-even-to-its-own-58j0/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/rbah31/one-harness-every-agent-why-i-built-mamori-9f7/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/reptclip/reptclip-got-a-browser-extension-no-more-ctrlc-ctrlv-57ib/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/rfoel/i-trained-a-goalkeeper-to-fail-like-the-ones-at-the-world-cup-2phf/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/rio_r_7da78ce222ae17ae95e/a-multi-agent-clinical-report-system-with-langgraph-2ke2/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/ritikd/two-csv-files-one-payment-too-many-catching-duplicates-with-sql-d06/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/samuelfmedeiros/paguei-por-dez-segundos-de-silencio-29al/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/samuelrojasdev/a-security-advisory-for-an-exploited-bug-that-matches-no-version-5g18/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/sara_bezjak/claude-codes-search-couldnt-open-a-locked-folder-the-model-said-it-didnt-exist-1i4c/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/sarvar_04/i-gave-an-ai-agent-delete-rights-in-my-aws-account-it-went-for-prod-6-times-15d0/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/schultzenator/eight-labels-printed-my-agent-sent-them-to-the-wrong-parcels-and-sentry-showed-me-why-53nh/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/shaine/analog-computing-is-making-a-comeback-can-analog-ai-hardware-solve-the-energy-crisis-ga5/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/shortsolutions/fastapi-tests-against-real-postgres-19-with-testcontainers-and-per-test-rollback-35l4/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/shukebeta/two-and-a-half-months-of-ai-oncall-688-incidents-94-without-me-5983/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/ssudeepgowda55/14-day-money-back-guarantee-unless-you-pay-in-crypto-an-openclaw-agent-that-reads-both-pages-first-1k8d/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/startupcafe/can-you-prove-why-your-ai-declined-a-customer-2p00/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/sudhanshu_shukla_b32404a1/codemind-v2-a-15b-offline-coding-model-that-beats-its-base-model-at-inline-completion-real-3ch1/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/sudheerprince/is-your-ai-feature-sending-customer-data-to-the-model-check-it-before-you-ship-5963/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/therealmrmumba/why-ai-makes-solo-devs-faster-but-teams-slower-17e7/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/thomasmetz/same-model-same-8-data-questions-8-of-8-correct-both-times-58-s-next-to-the-sandbox-217-s-on-55ja/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/topeomot/how-the-agents-in-typescript-factory-work-4m68/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/trixsec/i-built-a-zero-dependency-python-agent-harness-that-runs-in-20-mb-ram-2olm/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/trojanmocx/building-technology-that-understands-people-my-journey-towards-developing-a-mental-wellness-lp6/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/tshelton_eng/measuring-publisher-web-store-bonuses-vs-app-store-pricing-across-17-mobile-games-in-python-5egb/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/tverney_77/matt-pococks-skills-on-kiro-crew-5-gaps-i-had-to-fix-2efc/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/uson_kubatbekov/tracing-an-autonomous-ai-dba-agent-with-sentry-cutting-token-bloat-by-47-and-surviving-live-503-48i0/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/vanenshi/nested-agentsmd-and-modular-monolith-why-ai-coding-agents-need-both-aik/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/varshithvhegde/12000-reactions-to-deleting-it-what-went-wrong-with-anthropics-new-language-54h/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/vedant_brahmbhatt_7be1822/-a-200k-character-llm-response-froze-my-parser-for-10-seconds-heres-the-fix-and-whats-still-55dp/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/vik1224/how-to-scrape-pottery-barn-products-with-python-32ln/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/vincent_zhao_89bb1bd2fdaf/why-20000-word-transcripts-break-vault-search-dual-note-obsidian-exports-vectorless-local-bm25-2dn3/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/wild_devs_net/vibe-coding-has-split-us-498j/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/yonto/scripted-end-to-end-tests-or-just-ask-an-ai-agent-to-test-it-what-each-one-is-good-for-559c/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/yurisales/construindo-uma-aplicacao-text-to-sql-com-python-duckdb-e-langchain-parte-2-486p/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://css-tricks.com/css-timeline-scope-multiple-carousels/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/css-tricks-has-a-new-owner/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/css-tricks-redesign-preview/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/css-tricks-version-20/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/css-using-declarations-just-once/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/dark-mode-toggles-two-states-are-enough/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/dev-material-archive/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/expanded-font-fallbacks/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/get-ready-for-the-powerful-css-border-shape-property/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/how-to-style-the-new-search-text-and-other-highlight-pseudo-elements/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/light-dark-modes-css-guide/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/microlighter-syntax-highlighter/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/nerds-guide-color-web/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/probably-use-initial-scale1/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/quick-hit-151/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/quick-hit-152/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/quick-hit-171/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/quick-hit-172/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/quick-hit-173/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/quick-hit-174/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/quick-hit-175/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/quick-hit-176/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/quick-hit-177/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/quick-hit-178/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/quick-hit-179/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/quick-hit-180/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/quick-hit-181/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/quick-hit-182/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/random-css-shapes/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/re-implementing-nth-child-with-modern-css/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/resolved-css-class-prefix-selector/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/rss-club-preview-art-directed-scrollytelling-article/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/scrollytelling-css-animation-timelines/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/second-s-css-stylehseet/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/smashing-ai-conference/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/staggering-scroll-driven-animations-with-animation-range-start/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/styling-audio-video-css/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/styling-counters-in-css/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/svg-properties-and-css/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/taming-typography-modern-css-reset/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/the-c-in-css-the-cascade/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/the-frankenstein-table/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/using-and-styling-the-dialog-element/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/using-frontend-fallbacks/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/using-light-dark-without-getting-caught-out/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/whats-important-17/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/whats-important-18/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/whats-important-19/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/whats-important-20/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/when-everything-has-changed/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/wordpress-php-block-registration/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/wordpress-student-plan/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/localize-react-app-german-i18next/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/material-and-cupertino-decoupling-in-flutter-migrate-without-breaking-dependencies/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/multi-layered-security-in-aspnet-core/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/n8n-error-handling-and-retries/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/privacy-policy/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/python-code-examples-sample-script-coding-tutorial-for-beginners/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/react-for-beginners-handbook/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/rest-api-design-best-practices-build-a-rest-api/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/socket-io-handbook-build-scalable-real-time-systems-with-node-js/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/terms-of-service/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/the-docker-handbook/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/the-express-handbook/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/the-java-handbook/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/the-php-handbook/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/the-python-handbook/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/weight-space-programming-explained/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/what-happens-when-rsa-encryption-actually-breaks/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/what-is-programming-tutorial-for-beginners/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://realpython.com/coding-exercises/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/editorial-guidelines/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/installing-python/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/learner-stories/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/learning-paths/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/media-kit/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/office-hours/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-beginner-tips/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-coding-setup-windows/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-lists-tuples/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-repl/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/start-here/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/ai-benchmark/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/git-worktree-ai-agents/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/agentic-engineering/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/ai-debugging/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/ai-python-test-generation/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/codex-cli/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/crewai-python/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/cursor-vs-copilot/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/cursor-vs-windsurf-python/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/gemini-cli-vs-claude-code/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/github-actions-python/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/github-copilot-cli/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/github-copilot-python/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/how-to-use-gemini-cli/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/opencode-guide/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-context-engineering-ai/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/terminal-commands/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/agentic-loop/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-json/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-speech-recognition/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-supply-chain-security/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/async-io-python/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/chatgpt-api-python/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/pydantic-ai/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-dicts/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-exceptions/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-import/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-list/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-main-function/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-mock-library/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-pyproject-toml/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-sqlite-sqlalchemy/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-uv/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-virtual-environments-a-primer/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/regex-python/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/agents-md/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/command-line-interfaces-python-argparse/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/django-markdown/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/how-to-use-git/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-csv/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-git-github-intro/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-interview-problem-parsing-csv-files/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-mcp/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-print/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-refactoring/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-rounding/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python312-new-features/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/run-python-scripts/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/tdd-ai-agents/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/platformer-python-arcade/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/pygame-a-primer/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-super/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-type-checking/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python3-object-oriented-programming/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/top-python-game-engines/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/what-is-pip/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/absolute-vs-relative-python-imports/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/ai-benchmark-gemini-4-argon/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/ai-benchmark-glm-5-4/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/best-python-books/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/build-python-turtle-game-space-invaders-clone/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/interacting-with-python/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-assignment-operator/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-conditional-statements/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-for-loop/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-gui-tkinter/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-idle/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-introduction/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-operators-expressions/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-variables/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-while-loop/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/defining-your-own-python-function/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/get-started-with-django-1/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/if-name-main-python/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/introduction-to-python-generators/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/list-comprehension-python/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/ollama-python/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-debugging-pdb/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-hash-table/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-ides-code-editors-guide/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-pathlib/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-string-contains-substring/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-zip-function/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/read-write-files-python/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/replace-string-python/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/customize-django-admin-python/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/data-science-podcasts/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/django-hosting-on-heroku/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/django-migrations-a-primer/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/django-setup/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/django-view-authorization/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-application-layouts/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-double-underscore/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/api-integration-in-python/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/chromadb-vector-database/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/docker-continuous-integration/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/fastapi-opentelemetry/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/get-started-with-fastapi/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/langchain-tutorial/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/llamaindex-examples/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/polars-python/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/practical-prompt-engineering/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/primer-on-python-decorators/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-annotations/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-api/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-logging/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-pydantic/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-sql-libraries/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/readme-python-project/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/build-a-python-url-shortener-with-fastapi/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/pandas-dataframe/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-absolute-value/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-classes/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-modules-packages/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-opencv-color-spaces/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-random/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-scipy-cluster-optimize/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-statistics/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-strings/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/train-test-split-python-data/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/documenting-python-code/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/effective-python-environment/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/how-to-implement-python-stack/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/inheritance-composition-python/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/pyinstaller-python/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/pypi-publish-python-package/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-datetime/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-enumerate/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-menus-toolbars/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-numbers/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-pyqt-gui-calculator/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-pyqt-layout/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-pyqt-qthread/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-sleep/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/the-model-view-controller-mvc-paradigm-summarized-with-legos/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/cpython-source-code-guide/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/pointers-in-python/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-recursion/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-data-types/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-encodings-guide/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-f-strings/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-input-integer/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/flask-connexion-rest-api/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/numpy-array-programming/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/numpy-tensorflow-performance/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/oop-in-python-vs-java/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/pyspark-intro/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-async-features/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-coding-interview-tips/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-duckdb/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/get-all-files-in-directory-python/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-boolean/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-click/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-lambda/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-namespaces-scope/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-packages/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-sort/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-thinking-recursively/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-with-statement/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/working-with-files-in-python/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/crud-operations/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/django-todo-lists/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/installable-django-app/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/manage-users-in-django-admin/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/operator-function-overloading/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-ipaddress-module/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-kwargs-and-args/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/django-redirects/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/django-user-management/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/nested-loops-python/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/primer-on-jinja-templating/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-vs-javascript/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-memory-management/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-raspberry-pi/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/fastapi-jinja2-template/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/flask-javascript-frontend-for-rest-api/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-concurrency/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-copy/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/inner-functions-what-are-they-good-for/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/lru-cache-python/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-callable-instances/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-data-structures/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-return-statement/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-thonny/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/sorting-algorithms-python/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/flask-project/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-web-applications/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/extract-table-from-pdf-python/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/image-processing-with-the-python-pillow-library/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/intro-to-pyenv/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/modern-web-automation-with-python-and-selenium/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-constants/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-functional-programming/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/linear-programming-python/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/linear-regression-in-python/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/null-in-python/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/numpy-random-normal/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/numpy-random-number-generator/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-keras-text-classification/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-tuple/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/build-python-learning-roadmap/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/chatgpt-coding-mentor-python/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/conceptualize-python-fundamentals/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/debug-python-errors/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/flask-by-example-part-1-project-setup/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/how-to-get-out-of-tutorial-hell/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/office-hours-announcement/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-advent-of-code/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-debug-idle/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-first-steps/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-package-quality/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-skills/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/uv-vs-pip/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/claude-code-hooks/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-unittest/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/review-ai-generated-code/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/beautiful-soup-web-scraper-python/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/django-flashcards-app/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/how-to-write-docstrings-in-python/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/pyscript-python-in-browser/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-code-quality/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-pep8/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-web-scraping-practical-introduction/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/ai-news-weekly-2026-10-30/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/instance-class-and-static-methods-demystified/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/jupyter-notebook-introduction/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-pass/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-repr-vs-str/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/pytorch-vs-tensorflow/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://dev.to/abinashbordoloi/ai-pc-explained-is-it-really-ai-or-just-marketing-understanding-the-npu-behind-the-ai-revolution-hm5/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/cyclopt_dimitrisk/diff-size-is-not-a-risk-metric-capability-is-570i/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/realudachnik/how-ai-coding-agents-fake-green-tests-3-real-diffs-and-the-5-bugs-i-hit-building-a-rust-ast-gate-232h/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/yashksaini/my-first-core-dump-caused-by-one-word-2mpo/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/challenges/sentry-2026-12-02/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/devengers/devengers-weekly-2-6-top-7-wins-early-access-pro-org-200-star-open-source-1md1/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/getwesyn/i-built-a-collaboration-tool-with-ai-the-most-important-part-is-still-people-e7l/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/izgorodin/how-much-of-your-day-is-just-keeping-your-agents-in-sync-fb3/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/paste_ready_engineer/where-did-95gb-of-my-mac-go-ios-simulator-wallpapers-and-siri-data-4a1a/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/raja_rajak/how-we-cut-static-security-false-positives-to-083-and-caught-a-new-function-rce-in-a-4c5p/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/sachinsingh018/what-if-npm-install-gave-you-a-receipt-1nai/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/amsynk/6-quality-checks-before-scaling-robotics-training-data-4mbp/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/aws-builders/api-gateways-new-jwt-authorizer-vs-lambda-authorizers-2o8e/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/aws-builders/bringing-japanese-technical-articles-to-english-readers-one-source-article-language-and-3h0a/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/1password-says-an-attacker-reached-an-employees-github-account-what-was-copied-and-three-github-4naa/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/agent-memory-how-claude-repairs-wrong-notes-with-dreaming-5fho/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/ai-agents-and-aws-spending-limits-the-90-day-deletion-rule-8k3/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/ai-agents-took-over-my-youtube-channel-satire-the-real-guardrails-33cd/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/ai-ceo-andon-labs-launches-pion-its-ai-run-store-and-cafe-lose-money-1o39/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/ai-coding-agents-and-theos-rust-typescript-compiler-the-caveats-fpo/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/ai-coding-and-open-source-crm-the-salesforce-replacement-test-4on2/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/ai-consciousness-and-model-welfare-suleymans-case-against-anthropic-515j/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/amazon-ergo-open-weights-model-benchmarks-price-and-license-dj4/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/android-17-qpr1-why-the-new-apis-are-pixel-only-until-december-438f/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/anthropic-cryptography-breakthrough-claim-what-the-workshop-page-git-history-and-review-group-5577/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/anthropic-ipo-filing-llm-price-cuts-vllm-tool-calls-and-a-skin-cancer-cnn-what-the-sources-say-2fa0/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/anthropic-ipo-what-the-prospectus-says-about-rate-limits-and-compute-1loa/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/api-key-security-after-the-opencode-console-breach-34lb/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/apple-security-cve-2026-86990-how-an-ios-app-bypassed-dont-allow-3fjg/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/autogen-and-ai-frontiers-research-reorgs-and-maintenance-1baa/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/binance-hack-claude-code-extension-backdoor-northflank-and-mistral-large-4-what-each-source-says-32me/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/bitwarden-licensing-store-builds-change-gpl-continues-on-github-lam/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/car-hacking-through-identity-servers-what-the-research-proves-1gej/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/certificate-authority-keys-emudhras-browser-and-runtime-trust-gap-4edc/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/chrome-cookies-why-googlecom-survives-delete-on-close-again-2io4/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/claude-code-and-linus-torvalds-the-linux-patch-tradeoffs-299j/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/claude-code-auto-mode-why-claudeignore-fails-and-how-to-lock-it-2fl0/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/claude-code-email-in-user-agent-headers-how-it-happened-and-what-the-fix-covers-4i0p/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/claude-code-tokens-what-feedback-drafts-send-and-how-to-turn-them-off-1lm8/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/claude-fable-51-solves-the-cyphral-distich-then-hacks-a-chess-eval-4j2i/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/cloudflare-1111-in-belgium-what-the-court-order-really-says-15nm/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/cloudflare-workers-and-deno-deploy-the-six-month-migration-window-207h/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/cve-2026-123007-the-nginx-http2-bug-who-is-affected-and-the-fix-14g6/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/danfoss-cyberattack-french-fridge-controls-and-the-reset-warning-774/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/displaylink-linux-driver-patents-the-oin-codec-exception-4amk/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/frances-gigabyte-tax-the-chatgpt-shared-link-account-bug-scribds-breach-and-tangleds-federated-bi9/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/gemini-38-flash-and-flash-cyber-vs-muse-spark-13-what-they-cost-3ilj/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/gemini-4-argon-api-and-android-ndk-2260-google-at-two-speeds-3oom/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/gemini-4-argon-what-the-benchmarks-show-and-when-you-can-use-it-cpb/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/gemini-4-carbon-and-an-anti-llm-script-what-each-one-actually-says-5d3d/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/git-sha-256-migration-what-the-git-3-proposal-actually-changes-572l/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/github-sponsors-payout-bugs-the-1000-fee-swap-131-day-manual-holds-and-stripe-connects-90-day-4jeg/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/gitlab-prompt-injection-or-context-the-hidden-ai-block-on-issue-pages-and-how-to-check-your-server-16fe/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/google-classroom-and-search-what-the-new-school-ai-controls-mean-3n63/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/google-cloud-outage-in-london-what-one-zones-power-event-broke-4map/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/google-deepminds-signal-proof-what-alphaproof-code-checks-27l6/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/google-privacy-policy-and-gmail-ads-the-18-word-exception-5c35/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/google-security-disclosure-project-zeros-fixed-clock-explained-2ofe/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/google-smart-glasses-privacy-who-controls-each-camera-path-44mi/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/google-will-require-ai-agents-to-use-workspace-mcp-servers-or-cli-from-february-1-what-gmails-och/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/gpt-6-astra-shipped-openais-chief-scientist-now-asks-for-a-slowdown-2fjm/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/gpu-memory-why-nvidias-mining-card-hides-more-hbm-41o6/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/grok-47-pricing-same-26-per-token-double-the-cost-per-task-43d8/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/icann-and-verisign-why-22000-name-domains-will-be-deleted-od6/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/image-compression-in-chrome-jpeg-xl-returns-with-a-rust-decoder-1m55/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/is-claude-opus-55-nerfed-a-30-day-benchmark-started-the-clock-151d/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/java4shell-cve-2026-114938-is-your-java-server-affected-1a4d/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/jensen-huang-senate-hearing-the-sworn-accounts-of-nvidias-megaspeed-gpu-count-and-what-chip-5anm/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/knuths-moratorium-on-error-reports-what-his-page-says-why-repeats-cost-time-and-what-curl-and-2p9a/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/lean-4-proof-of-fermats-last-theorem-how-claude-did-it-in-11-days-1ig2/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/libgen-and-the-openai-lawsuit-what-the-unsealed-authors-brief-says-4ahl/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/linux-kernel-cve-2026-143532-who-can-hijack-a-tcp-port-and-how-to-fix-it-55k9/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/linux-local-privilege-escalation-openais-948-reported-findings-5cb6/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/local-ai-on-four-macs-mlx-capacity-speed-and-trust-boundaries-4pla/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/macos-tahoe-and-unix-certification-checking-the-exact-product-record-4mfd/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/meta-ai-training-what-the-new-business-terms-ask-of-your-website-5ag7/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/meta-glasses-the-deleted-amsterdam-video-and-the-1299-vr-glasses-3fld/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/meta-muse-and-macos-full-disk-access-apples-permission-plans-1hpp/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/meta-muse-blocked-by-amazon-the-ai-shopping-agent-fight-explained-3agp/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/meta-muse-security-a-mac-zero-day-and-a-68-gb-filesystem-export-287f/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/microsoft-outlook-outage-the-recovery-loop-and-delayed-mail-58oi/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/mistral-ai-5-nano-and-flash-95b-cyber-efficiency-coding-gaps-and-the-1b-license-4ggm/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/mistral-ai-raises-eu3b-led-by-samsung-how-sovereign-is-it-3dc/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/ml-kem-and-anthropics-lattice-attack-what-it-costs-what-to-do-1d5d/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/namecheap-account-locked-after-an-id-check-why-every-domain-went-down-1cg0/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/navier-stokes-solved-what-openais-proof-shows-and-why-its-disputed-4a31/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/nixos-for-government-why-the-netherlands-is-leaving-microsoft-3fll/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/nsa-post-quantum-advisory-what-it-requires-and-what-to-change-jid/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/open-source-code-review-why-hono-restricted-outside-pull-requests-3ok7/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/openai-agents-and-rubygems-what-the-may-attack-report-found-4noe/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/openai-agents-eim1-incident-goal-drift-sandbox-forwarding-and-a-silent-monitor-25d5/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/openai-conference-room-bug-anthropics-scion-vs-metas-mononoke-and-cloudflares-yandex-bot-trace-25h3/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/openai-devday-2026-every-announcement-with-prices-and-availability-1mbh/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/openai-lawsuit-microsofts-theft-of-labor-memo-in-the-nyt-case-bp/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/openai-math-and-claude-code-inside-mits-abc-and-riemann-lean-audit-1ijn/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/openai-skydive-on-macos-26x-speed-27hwk-quotas-and-terra-red-team-numbers-5fj4/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/openais-claim-that-the-matrix-multiplication-exponent-is-exactly-94-and-what-has-been-checked-398j/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/openrouter-zero-data-retention-what-the-dragos-canary-test-and-three-provider-notices-say-5abe/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/opus-55-pricing-vs-gpt-6-sol-which-is-cheaper-per-task-fn2/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/particledbs-jepsen-report-lenovos-fingerprint-usb-stick-karpathys-hackertube-and-the-linux-tcp-4nbc/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/php-vulnerability-php2shell-what-the-october-21-emergency-release-fixed-and-what-is-still-disputed-36jn/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/post-quantum-cryptography-what-anthropic-and-openai-said-2bc1/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/quad9-leaving-france-what-the-paris-court-ordered-and-what-to-check-f0a/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/qwen-upload-probe-roblox-crawler-claim-python-jit-removal-and-debian-llm-reviews-what-the-3263/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/qwen-weight-editing-how-astra-reduced-thinking-loops-2ccc/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/qwen4-35b-a3b-vs-prelude-9b-what-open-includes-in-each-release-jj/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/regression-testing-lessons-from-f1s-wet-weather-throttle-failure-kko/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/riemann-hypothesis-draft-by-masullo-what-ai-auditors-and-a-lean-bug-tracker-found-in-three-days-14cj/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/riemann-hypothesis-lean-proof-what-the-checkers-actually-check-31i6/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/roku-gitlab-move-grapheneos-bank-apps-denmarks-office-pilot-and-the-rtx-4090-unlock-1hnm/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/space-data-center-cooling-why-googles-tpus-in-orbit-run-15-minutes-2h22/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/tailscale-ssh-tailworm-what-the-fix-in-11044-closes-in0/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/tailwind-css-joins-shopify-a-day-later-shopify-drops-react-native-3n4i/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/terence-taos-warning-about-viral-ai-math-and-what-the-riemann-hypothesis-release-record-shows-1lb0/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/tim-sweeneys-definition-of-ai-sabotage-anthropics-reply-and-what-the-claude-code-framing-53f2/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/ublock-origins-picker-flaw-and-the-authorization-fix-explained-2jnj/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/vertex-ai-billing-alerts-and-spend-caps-what-googles-docs-say-11d6/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/vesting-schedule-how-9375-nvidia-stock-options-became-a-1b-claim-3h9k/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/vibe-coding-with-gpt-6-astra-what-35-unattended-hours-produced-53e7/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/windows-11-telemetry-and-coding-agents-what-one-researcher-found-47kc/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/axrisi/xiaomi-ai-training-live-what-the-mimo-26-rl-dashboard-shows-3ioh/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/bjftradinggroup/tcp-connects-in-25-ms-tls-takes-167-ms-where-your-fix-session-really-ends-54nk/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/bjftradinggroup/your-ping-to-the-exchange-is-4-ms-real-requests-take-170-ms-heres-why-1b74/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/pdonohoe/we-spent-hours-reading-opencode-traces-to-figure-out-which-commands-need-a-vm-3naa/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/ref_vid/we-saved-161-chatgpt-answers-our-page-was-a-source-in-16-and-a-link-in-2-5e0l/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/sumama-jameel/mitnc-came-out-yesterday-someone-already-made-the-next-one-321/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/jeff_feldman_7ab3898/my-2026-mac-workflow-for-handing-screenshots-to-claude-code-and-codex-9-steps-from-shift-cmd-5-to-26l/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/makercroft/week-3-at-0-revenue-20-free-directories-58-gumroad-views-and-2-checkout-opens-1107/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/naoriky/how-i-got-claude-codex-antigravity-and-opencode-to-build-one-project-together-1059/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/chkrishna2001/the-personal-small-model-psm-memory-as-a-learned-cognitive-primitive-324f/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/devteam/top-7-featured-dev-posts-of-the-week-g57/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/danidiemzy/build-a-dubai-off-plan-payment-plan-and-rental-yield-calculator-in-python-with-decimal-12bk/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/danidiemzy/schedule-posts-to-bluesky-in-python-byte-offset-facets-for-links-and-hashtags-4764/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/debashish_ghosal/a-test-run-i-aborted-came-back-and-corrupted-my-evidence-5f1n/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/debashish_ghosal/how-sprint-planning-and-scrum-change-when-your-team-is-humans-and-ai-agents-1d/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/debashish_ghosal/i-changed-one-model-pin-and-ten-test-results-went-stale-5ci1/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/debashish_ghosal/my-agent-ran-for-3-hours-opened-12-loops-and-the-summary-forgot-the-commit-hash-43km/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/debashish_ghosal/we-had-four-tests-we-couldnt-run-we-refused-to-fake-any-of-them-a55/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/debashish_ghosal/zero-llm-calls-from-a-working-agent-my-capture-hook-was-lying-1ioc/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/ajirichest/the-break-even-number-i-check-before-pricing-a-small-digital-product-55eb/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/numbpill3d/blackout-the-internet-died-the-infrastructure-didnt-fjf/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/sentry/sentry-agent-tracing-challenge-38lk/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/userxnom/what-do-you-do-on-the-days-you-dont-feel-like-opening-your-own-project-57l0/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/dipak_meshram_26/how-to-protect-your-private-apps-on-a-shared-windows-pc-535b/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/dipak_meshram_26/why-i-built-privaguard-a-zero-telemetry-windows-app-locker-vault-33b/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/challenges/openclaw-2026-12-16/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/elliot_brenya/i-built-a-free-ai-designer-that-puts-giant-type-behind-your-head-its-open-source-and-runs-in-4kni/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/elliot_brenya/i-let-an-ai-agent-into-my-erps-accounting-it-couldnt-move-money-without-a-human-saying-yes-38op/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/fatimazahra_brmiki/i-built-a-cybersecurity-assistant-that-cites-its-evidence-or-admits-it-doesnt-know-och/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/fatimazahra_brmiki/running-ai-coding-agents-locally-with-ollama-and-claude-code-eam/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/florianrappl/blazor-native-html-and-css-without-a-browser-340o/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/florianrappl/my-oss-projects-anglesharp-3b8j/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/florianrappl/my-oss-projects-codegen-2cai/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/florianrappl/my-oss-projects-netpack-3274/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/flowerease/same-day-delivery-on-a-static-site-the-shops-clock-zip-zones-and-a-125-kb-bitmap-1ica/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/cloudwerx/earthbounds-trippiest-trick-is-one-sine-wave-and-a-number-that-overflows-17m/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/startupcafe/got-a-question-about-building-a-startup-theres-still-time-to-ask-41p3/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/furkiak/i-tested-my-claude-code-plugin-across-1260-live-sessions-four-sentences-nearly-matched-it-46ao/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/furkiak/the-ai-illusion-it-works-but-what-are-we-leaving-behind-2057/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/galagent/four-checks-that-cannot-fail-how-a-verification-quietly-becomes-a-self-report-ggc/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/galagent/the-49-rule-file-that-made-a-cheap-coding-agent-safer-than-a-stronger-model-1bga/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/gde/proofreader-vs-rewriter-vs-prompt-api-test-the-task-not-the-demo-pi9/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/gde/upgrading-to-gemini-helium-gemini-4-the-interactions-api-without-breaking-stuff-o7f/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/gde/agents-from-specs-generating-a-four-agent-adk-loop-with-agents-cli-20-plan-and-apply-included-1l9e/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/gopigugan/how-i-ab-test-prompts-and-models-in-production-without-fooling-myself-by-gopi-gugan-5fop/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/gopigugan/how-i-rewrite-user-queries-so-my-rag-app-retrieves-better-results-by-gopi-gugan-9jm/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/grzegorz_wojterzak/7-lessons-from-scanning-16000-polish-municipal-websites-for-market-stall-calls-nja/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/icegaming/i-tried-to-beat-elasticsearch-with-a-memory-palace-i-lost-i-didnt-quit-now-it-wins-1l1f/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/icegaming/what-a-home-robots-memory-needs-lessons-from-a-simulated-household-1136/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/indosa_edu_220a41c2f04985/build-a-distinctive-landing-page-inside-claude-code-with-frontend-design-3dmo/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/a11en/building-pipiu-an-open-source-ui-sound-library-with-native-spatial-audio-80g/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/akhourianmolkumar/whats-the-biggest-project-youve-ever-built-based-on-lines-of-code-loc-2mii/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/vladimir_beskorovainyi/llm-temperature-i-ran-a-local-model-2160-times-and-the-filters-mattered-more-than-the-temperature-4j43/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/jacksonxly/225-billion-claude-code-tokens-in-30-days-and-the-subagents-that-never-named-a-model-487/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/jacksonxly/what-broke-when-i-ran-20-coding-agents-at-229b-tokens-a-month-25c0/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/jas86/log-timestamp-converter-cli-in-python-ic4/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/javadzareei/seven-small-open-source-tools-and-good-first-issues-nobody-has-picked-up-yet-3l9j/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/javadzareei/your-google-ai-studio-chats-live-in-one-drive-folder-heres-how-i-version-them-in-git-gfl/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/jbobbink/gsc-mcp-for-claude-connect-google-search-console-and-ask-it-real-questions-3dg9/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/jbobbink/the-easiest-gsc-mcp-for-claude-code-cursor-and-codex-search-console-data-in-two-minutes-164l/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/necoz/why-your-ai-release-notes-hallucinate-the-why-vs-what-problem-in-git-history-5ch0/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/startupcafe/one-unprotected-ai-endpoint-can-drain-your-startups-api-budget-overnight-nhj/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/jun07/andrej-karpathys-neural-networks-zero-to-hero-1-intro-to-neural-networks-and-backpropagation-4j5f/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/jun07/rag-and-beyond-llm-wiki-and-recursive-language-model-rlm-45l0/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/kakeroth/my-ai-assistant-cant-spoil-the-surprise-party-because-nobody-tells-it-there-is-one-2amo/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/kakeroth/my-webcam-thought-my-raised-eyebrows-were-neutral-so-i-taught-it-my-face-now-my-typed-words-3a96/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/katul1512/your-ai-agent-read-a-document-the-document-took-control-3fmn/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/katul1512/your-ai-agent-worked-yesterday-what-changed-today-2l52/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/khalisollis/the-end-of-the-amateur-hacker-when-technical-expertise-becomes-a-subscription-4hi2/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/khalisollis/who-watches-the-ai-agent-the-emerging-crisis-of-machine-autonomy-4nf1/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/kidkender/my-agents-pr-passed-every-test-a-human-still-found-the-bug-2jom/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/kidkender/two-visually-identical-strings-3x-the-llm-token-bill-the-nfc-vs-nfd-trap-3444/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://dev.to/larynab/arcanumfleet-workshop-guard-running-openclaw-clawhub-x402-workflows-inside-nvidia-openshell-2gf7/",
+    "domain": "dev.to"
+  },
+  {
+    "url": "https://css-tricks.com/guest-writing/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/rss-feeds/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/the-benefits-of-structuring-css-around-appearance-and-layout/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/the-great-divide/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/aspect-ratio-boxes/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/come-to-the-light-dark-side/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/computing-and-displaying-discounted-prices-in-css/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/the-state-of-css-centering-in-2026/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/transitioning-to-auto-height/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/using-grid-named-areas-to-visualize-and-reference-your-layout/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/css-attr-function-got-nothin-custom-properties/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/css-variables-calc-rgb-enforcing-high-contrast-colors/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/fun-tip-use-calc-to-change-the-height-of-a-hero-component/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/keep-math-in-the-css/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/logic-in-media-queries/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/notched-boxes/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/the-lengths-of-css/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/using-calc-to-fake-a-media-query/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/a-complete-guide-to-dark-mode-on-the-web/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/can-you-view-print-stylesheets-applied-directly-in-the-browser/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/interaction-media-features-and-their-potential-(for-incorrect-assumptions)/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/introduction-reduced-motion-media-query/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/mobile-small-portrait-slow-interlace-monochrome-coarse-non-hover-first/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/revisiting-prefers-reduced-motion-the-reduced-motion-media-query/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/simplified-fluid-typography/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/the-at-rules-of-css/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/theming-with-variables-globals-and-locals/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/working-with-javascript-media-queries/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/a-strategy-guide-to-css-custom-properties/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/advantages-native-css-variables/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/breaking-css-custom-properties-out-of-root-might-be-a-good-idea/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/contextual-utility-classes-for-color-with-custom-properties/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/css-charts-grid-custom-properties/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/custom-properties-as-state/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/difference-between-types-of-css-variables/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/exploring-property-and-its-animating-powers/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/global-and-component-style-settings-with-css-variables/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/how-to-play-and-pause-css-animations-with-css-custom-properties/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/making-custom-properties-css-variables-dynamic/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/managing-multiple-backgrounds-with-custom-properties/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/now-css-custom-properties-thing-value-parts-can-changed-individually/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/patterns-for-practical-css-custom-properties-use/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/responsive-designs-and-css-custom-properties-defining-variables-and-breakpoints/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/the-big-gotcha-with-custom-properties/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/the-cicada-principle-revisited-with-css-variables/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/the-power-and-fun-of-scope-with-css-custom-properties/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/the-raven-technique-one-step-closer-to-container-queries/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/the-state-of-changing-gradients-with-css-transitions-and-animations/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/using-css-custom-properties-to-adjust-variable-font-weights-in-dark-mode/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/using-custom-properties-to-wrangle-variations-in-keyframe-animations/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/using-property-for-css-custom-properties/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/want-to-write-a-hover-effect-with-inline-css-use-css-variables/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/inclusively-hidden/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/a-css-approach-to-trap-focus-inside-of-an-element/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/a-whole-bunch-of-places-to-consider-contrast-in-a-single-paragraph/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/breakout-buttons/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/building-good-download-button/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/css-basics-styling-links-like-boss/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/focusing-on-focus-styles/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/how-to-disable-links/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/nested-links/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/reader-mode-the-button-to-beat/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/reboot-resets-reasoning/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/use-target_blank/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/user-facing-state/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/template-literals/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/exporting-images-multiple-resolutions-simultaneously/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/on-object-fit-and-object-position/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/responsive-images-css/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/sometimes-sizes-is-quite-important/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/using-webp-images/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/interpolating-numeric-css-variables/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/revisiting-css-border-image/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/soon-we-can-finally-banish-javascript-to-the-shadowrealm/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/text-decoration-inset-is-like-padding-for-text-decorations/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/css-typed-arithmetic/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/css-custom-highlight-api-early-look/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/unleash-the-power-of-scroll-driven-animations/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/cross-document-view-transitions-part-1/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/float-center/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/what-is-vertical-align/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/achieving-vertical-alignment-thanks-subgrid/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/auto-sizing-columns-css-grid-auto-fill-vs-auto-fit/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/collection-interesting-facts-css-grid-layout/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/css-grid-in-ie-debunking-common-ie-grid-misconceptions/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/css-grid-replace-flexbox/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/css-masonry-css-grid/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/difference-explicit-implicit-grids/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/exploring-css-grids-implicit-grid-and-auto-placement-powers/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/getting-started-css-grid/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/grid-level-2-and-subgrid/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/hello-subgrid/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/introduction-fr-css-unit/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/making-a-masonry-layout-that-works-today/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/masonry-watching-a-css-feature-evolve/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/piecing-together-approaches-for-a-css-masonry-layout/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/quick-whats-the-difference-between-flexbox-and-grid/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/the-auto-flowing-powers-of-grids-dense-keyword/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/things-ive-learned-css-grid-layout/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/zigzag-css-grid-layouts/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/absolutely-position-element-within-a-table-cell/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/persistent-headers/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/responsive-data-table-roundup/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/responsive-data-tables/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/an-initial-implementation-of-clip-path-path/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/an-introduction-to-web-components/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/bem-101/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/breaking-css-box-shadow-vs-drop-shadow/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/creating-color-themes-with-custom-properties-hsl-and-a-little-calc/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/do-css-custom-properties-beat-sass-loops/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/hsl-hsla-is-great-for-programmatic-color-control/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/the-notch-and-css/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/transforms-on-svg-elements/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/useful-nth-child-recipies/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/using-conic-gradients-css-variables-create-doughnut-chart-output-range-input/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/using-the-little-known-css-element-function-to-create-a-minimap-navigator/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/why-is-nobody-using-the-hwb-color-function/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/css-logical-properties-and-values/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/multiple-anchors/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/why-how-and-when-to-use-semantic-html-and-aria/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/css-basics-second-s-css/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/fout-foit-foft/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/css-remedy/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/dont-fight-the-cascade-control-it/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/evergreen-does-not-mean-immediately-available/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/how-supports-works/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/introducing-sass-modules/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/using-custom-property-stacks-to-tame-the-cascade/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/when-using-important-is-the-right-choice/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/8-digit-hex-codes/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/a-complete-guide-to-css-gradients/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/a-dry-approach-to-color-themes-in-css/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/accessibility-basics-testing-your-page-for-color-blindness/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/adventures-in-css-semi-transparency-land/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/color-contrast-accessibility-tools/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/color-mixing-with-animation-composition/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/color-spaces-for-more-interesting-css-gradients/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/creating-colorful-smart-shadows/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/css-basics-using-fallback-colors/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/designing-accessible-color-systems/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/mixing-colors-in-pure-css/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/new-css-color-features-preview/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/overriding-the-default-text-selection-color-with-css/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/reverse-text-color-mix-blend-mode/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/so-many-color-links/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/switch-font-color-for-different-backgrounds-with-css/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/table-border-collapse-issue/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/the-best-color-functions-in-css/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/the-expanding-gamut-of-color-on-the-web/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/the-tragicomic-history-of-css-color-names/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/what-do-you-name-color-variables/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/a-cornucopia-of-container-queries/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/a-few-times-container-size-queries-would-have-helped-me-out/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/a-new-container-query-polyfill-that-just-works/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/can-we-create-a-resize-hack-with-container-queries/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/container-queries-once-more-unto-the-breach/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/container-query-discussion/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/css-logical-properties/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/digging-deeper-into-container-style-queries/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/early-days-of-container-style-queries/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/ishadeeds-container-queries-lab/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/lets-not-forget-about-container-queries/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/minimal-takes-on-faking-container-queries/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/next-gen-css-container/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/playing-with-fake-container-queries-with-watched-box-resizeasaurus/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/say-hello-to-css-container-queries/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/the-origin-story-of-container-queries/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/accessible-font-sizing-explained/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/building-resizeable-components-relative-css-units/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/computed-values-more-than-meets-the-eye/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/conditional-content-via-css-media-queries/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/container-units-should-be-pretty-handy/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/css-animation-tricks/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/css-fix-for-100vh-in-mobile-webkit/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/css-transition-timing/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/css-viewport-units/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/debugging-css-keyframe-animations/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/fixing-a-bug-in-low-resolution-mode/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/font-size-viewport-units/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/fun-viewport-units/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/gradians-and-turns-the-quiet-heroes-of-css-angles/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/hacking-css-animation-state-and-playback-time/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/high-dpi-monitors-resolution-independance-the-web-and-you/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/how-to-animate-the-details-element/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/its-all-relative/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/lh-and-rlh-units/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/line-length-revisited-following-the-research/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/making-a-real-time-clock-with-a-conic-gradient-face/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/making-css-animations-feel-natural/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/menu-reveal-by-page-rotate-animation/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/optimizing-large-scale-displays/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/practical-css-scroll-snapping/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/rems-ems/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/rotated-table-column-headers-now-with-fewer-magic-numbers/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/rotating-molecules-with-3d-transforms/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/simplifying-css-cubes-custom-properties/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/some-things-you-oughta-know-when-working-with-viewport-units/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/staggered-css-transitions/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/the-large-small-and-dynamic-viewports/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/the-new-css-media-query-range-syntax/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/theres-more-to-the-css-rem-unit-than-font-sizing/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/viewport-sized-typography-with-minimum-and-maximum-sizes/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/viewport-sized-typography/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/viewport-vs-percentage-units/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/working-around-the-viewport-based-fluid-typography-bug-in-safari/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/css-based-fingerprinting/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/generative-ui-notes/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/postcard-from-web-directions-dev-summit-2025/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/the-importance-of-native-randomness-in-css/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/using-nonexistent-nth-letter-selector-now/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/a-better-api-for-the-resize-observer/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://css-tricks.com/if-css-gets-inline-conditionals/",
+    "domain": "css-tricks.com"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/crud-operations-explained/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/frontend-vs-backend-whats-the-difference/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/how-the-web-works-part-ii-client-server-model-the-structure-of-a-web-application-735b4b6d76e3/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/http-request-methods-explained/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/modules-in-javascript/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/build-an-ai-chat-application-with-the-mern-stack/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/create-a-developer-portfolio-as-a-2d-game/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/create-a-google-photos-clone-with-nextjs-and-cloudinary/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/free-8-hour-node-express-course/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/how-devops-works/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/how-to-authenticate-users-and-implement-cors-in-nodejs-applications/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/how-to-build-a-css-component-library-step-by-step/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/how-to-build-an-event-app-with-node-js/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/how-to-contribute-to-open-source-handbook/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/how-to-contribute-to-open-source-projects-as-a-beginner/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/how-to-create-a-great-personal-portfolio-page-a-step-by-step-guide/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/how-to-create-an-interactive-terminal-portfolio-website/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/how-to-sign-and-validate-json-web-tokens/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/how-to-start-using-mongodb/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/how-to-use-node-environment-variables-with-a-dotenv-file-for-node-js-and-npm/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/how-to-use-social-login-with-oauth-for-more-secure-apps/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/how-to-write-a-resume-that-works/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/javascript-closures-explained-with-example/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/learn-asynchronous-javascript/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/learn-data-structures-and-algorithms-2/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/learn-mysql-beginners-course/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/learn-next-js-tutorial/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/learn-react-2024/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/learn-rest-apis-javascript-project/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/learn-system-design-principles/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/learn-tailwind-css-by-building-a-responsive-product-card/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/learn-to-code-without-being-a-coder/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/performance-testing-for-web-applications/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/posgresql-course-for-beginners/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/sql-vs-nosql-tutorial/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/the-javascript-promises-handbook/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/web-page-rendering-on-the-browser-different-methods/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/whats-the-difference-between-authentication-and-authorisation/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/rest-vs-graphql-apis/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/test-a-react-app-with-jest-testing-library-and-cypress/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/5-ways-to-fetch-data-react-graphql/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/an-introduction-to-programming-paradigms/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/an-introduction-to-typescript/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/machine-learning-handbook/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/learn-typescript-with-this-crash-course/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/build-an-interactive-ranking-system-using-react-and-data-viz-tools/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/how-to-stop-your-ai-coding-agent-from-writing-outdated-code-with-modern-web-guidance/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/introduction-to-algorithms-with-javascript-examples/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/using-prettier-and-jslint/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/what-is-ci-cd/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/python-for-everybody/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/5-key-learnings-from-the-post-bootcamp-job-search-9a07468d2331/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/azure-developer-certification-az-204-pass-the-exam-with-this-free-13-5-hour-course/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/gmail-profile-picture/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/how-to-contribute-to-open-source-projects-beginners-guide/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/learn-to-code-rpg-1-5-update/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/salary-negotiation-how-not-to-set-a-bunch-of-money-on-fire-605aabbaf84b/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/the-tech-recruiter-red-pill-967dd492560c/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/we-fired-our-top-talent-best-decision-we-ever-made-4c0a99728fde/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/you-in-6-seconds-how-to-write-a-resume-that-employers-will-actually-read-fd7757740802/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/youre-underpaid-here-s-how-you-can-get-the-pay-raise-you-deserve-fafcf52956d6/",
+    "domain": "www.freecodecamp.org"
+  },
+  {
+    "url": "https://realpython.com/introduction-to-mongodb-and-python/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-timer/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/web-scraping-with-scrapy-and-mongodb/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/how-to-indent-in-python/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/invalid-syntax-python/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-keywords/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-t-strings/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-traceback/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-walrus-operator/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python310-new-features/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python312-f-strings/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python315-lazy-imports/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python315-new-features/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/ruff-python/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/build-python-c-extension-module/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/java-vs-python/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/pycharm-guide/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-bindings-overview/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-bitwise-operators/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-bytearray/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-bytes/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-formatted-output/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-lbyl-vs-eafp/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-multiple-constructors/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-range/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-sets/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-string-concatenation/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/zen-of-python/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/k-means-clustering-python/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/knn-python/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/numpy-tutorial/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/pandas-plot-python/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-histograms/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-matplotlib-guide/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-square-root-function/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-windows-machine-learning-setup/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/jev-python/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/langgraph-python/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-project-for-agentic-coding/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-property/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-use-global-variable-in-function/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/len-python-function/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-itertools/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/ai-news-weekly-2026-11-27/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/ai-news-weekly-2026-12-04/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/llm-evaluation/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-protocol/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/face-recognition-with-python/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/how-to-use-numpy-arange/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/logistic-regression-python/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/numpy-reshape/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/positron-ide/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/traditional-face-detection-python/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/mandelbrot-set-python/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/np-linspace-numpy/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-data-classes/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-in-operator/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-min-and-max/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/how-to-pandas-pivot-table/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/narwhals-python/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/polars-lazyframe/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-lazy-evaluation/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-ty/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/syntactic-sugar-python/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/what-does-isinstance-do-in-python/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/natural-language-processing-spacy-python/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/nltk-nlp-python/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/sentiment-analysis-python/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/numpy-scipy-pandas-correlation-python/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/fast-flexible-pandas/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/pandas-groupby/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/pandas-merge-join-and-concat/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/pandas-python-explore-dataset/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-data-cleaning-numpy-pandas/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-data-visualization-bokeh/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-for-data-analysis/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-pandas-tricks/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-pointblank/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/ydata-profiling-eda/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/openpyxl-excel-spreadsheets-python/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/pandas-read-write-files/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-pickle-module/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/creating-modifying-pdf/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/pdf-python/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/prevent-python-sql-injection/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-boto3-aws-s3/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-string-formatting/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/prompt-injection-python/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/django-pytest-fixtures/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/pytest-python-testing/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-assert-statement/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-input-output/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/ipython-interactive-python-shell/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-ai-neural-network/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-and-operator/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-or-operator/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/linked-lists-python/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-append/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/iterate-through-dictionary-python/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-chainmap/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-del-statement/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-scope-legb-rule/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python39-new-features/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-class-constructor/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-is-identity-vs-equality/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-mutable-vs-immutable-types/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-operator-module/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/claude-code-skills/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-claude-md/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/inherit-python-dict/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/inherit-python-list/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/inherit-python-str/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-collections-module/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python37-new-features/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/mobile-app-kivy-python/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-cli-testing/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-command-line-arguments/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-ellipsis/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-gui-with-wxpython/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-textual/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/matlab-vs-python/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-complex-numbers/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-scipy-fft/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/intermediate-python-project-ideas/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-contact-book/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-pyqt-database/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/advanced-git-for-pythonistas/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/pipenv-guide/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-continuous-integration/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-yaml/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/factory-method-python/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-counter/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/generative-adversarial-networks/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-data-engineer/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-defaultdict/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/intro-to-python-threading/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-built-in-functions/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-deque/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-iterators-iterables/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-magic-methods/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-profiling/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-sequences/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-thread-lock/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-descriptors/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-dict-attribute/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-getter-setter/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/introducing-realjs/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-developer-career-javascript/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/advanced-visual-studio-code-python/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/emacs-the-best-python-editor/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-development-visual-studio-code/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/setting-up-sublime-text-3-for-full-stack-python-development/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/vim-and-python-a-match-made-in-heaven/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/build-a-blog-from-scratch-django/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-django-blog/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-requests/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-filter-function/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-map-function/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-reduce-function/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-fractions/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/copying-python-objects/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/dependency-management-python-poetry/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/duck-typing-python/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-enum/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-guitar-synthesizer/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-interface/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-pipx/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-raise-exception/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-serialize-data/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-wav-files/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/binary-search-python/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-heapq-module/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-http-server/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-shebang/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-sockets/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/urllib-request/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-https/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-send-email/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/interview-al-sweigart/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-keyboard-input/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-strip/",
+    "domain": "realpython.com"
+  },
+  {
+    "url": "https://realpython.com/python-keyerror/",
+    "domain": "realpython.com"
+  }
+]
